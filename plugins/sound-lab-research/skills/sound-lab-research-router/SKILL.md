@@ -9,14 +9,7 @@ Keep Sound Lab work connected across conversations without turning this skill in
 
 ## Cross-conversation resume gate
 
-Synchronize from Git when starting a new conversation, restoring missing project state,
-changing research subjects, or when current repository evidence is required.
-
-For a same-thread continuation, reuse the verified snapshot when the task, evidence,
-working state and next action are already established.
-
-Recheck the relevant head before writing, resolving conflicts, or making a claim
-about the latest repository state.
+For every Sound Lab request that refers to ongoing work, a named research subject, or a short continuation such as "continue", synchronize from Git before continuing the task:
 
 1. Resolve the current default-branch head of `daken123-gif/sympathia`, retain the exact commit SHA, and read `GOVERNANCE.md` plus the applicable research/project index at that SHA.
 2. Only after the Sympathia authority record is fixed, resolve the current default-branch head of `daken123-gif/sound-lab` as a downstream implementation snapshot. Fetch `research/CURRENT.json` at that Sound Lab SHA only as a locator for linked artifacts, not as the authority for current research or product direction.
