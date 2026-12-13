@@ -13,6 +13,6 @@
     "developerName": "daken123-gif",
     "category": "Productivity",
     "capabilities": [],
-    "defaultPrompt": "GitHubのsound-lab最新main SHAを取得し、research/CURRENT.jsonと該当研究を同じSHAから読んで現在地を同期してから作業を続けてください。"
+    "defaultPrompt": "同期が必要なときは先にSympathiaの研究・判断を固定コミットで確認し、次にSound Labのmainを固定して同じ版のresearch/CURRENT.jsonと該当資料を参照してください。同じ会話での継続はスキルの条件に従い、検証済みの版を再利用してください。"
   }
 }
